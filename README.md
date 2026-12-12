@@ -72,3 +72,5 @@ Contributions are welcome! If you have suggestions, improvements, or additional 
 ## Author
 
 Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+
+![The dashboard running against the demo database the repo ships with](images/fig-0322-electropi-dashboard.png)
