@@ -15,6 +15,8 @@
 
 This project aims to create a set of Streamlit dashboards for visualizing and analyzing data within an organization's system. The dashboards provide interactive insights into user activity, subscriptions, course completion, capstone evaluations, coupon usage, and employment grant status.
 
+Hugging Face: [dashboard_electropi](https://huggingface.co/spaces/elsayedelmandoh/dashboard_electropi) - the Space behind the demo.
+
 ## Tasks
 
 1. **Registered and Subscribed Users Visualization:**
